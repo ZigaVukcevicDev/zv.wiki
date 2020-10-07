@@ -7,9 +7,9 @@
 
 Person image
 
-![](https://imgur.com/a/w8HBUNk)
+<img src="https://i.imgur.com/aMROoKg.png" alt="" />
 
 Side navigation with sections
 
-<img src="https://i.imgur.com/JqST29X.png" />
+<img src="https://i.imgur.com/JqST29X.png" alt="" />
 
