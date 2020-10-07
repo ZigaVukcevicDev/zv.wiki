@@ -7,9 +7,9 @@
 
 Person image
 
-![](https://pasteboard.co/JuvTlOu.png)
+![](https://imgur.com/a/w8HBUNk)
 
 Side navigation with sections
 
-![](https://pasteboard.co/JuvTwbV.png)
+![](https://imgur.com/a/O63iQhT)
 
