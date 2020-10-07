@@ -11,5 +11,5 @@ Person image
 
 Side navigation with sections
 
-<img src="//imgur.com/a/O63iQhT" />
+<img src="https://i.imgur.com/JqST29X.png" />
 
